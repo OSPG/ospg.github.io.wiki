@@ -1,0 +1,2 @@
+- scrum con sprint reviews cada 2 semanas con milestones
+- rama master con tags por release + rama develop + rama por feature 
